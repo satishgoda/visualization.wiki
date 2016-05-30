@@ -1,3 +1,17 @@
+* http://graphviz.org
+
+```dot
+digraph graphname {
+     a -> b -> c;
+     b -> d;
+     d -> a [style=dotted];
+     
+     a [label="a for", tooltip="A for Apple"];
+     b [shape=box];
+     c [shape=circle];
+     d [shape=diamond];
+ }
+```
 
 ## References
 * https://en.wikipedia.org/wiki/Graphviz
