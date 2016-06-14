@@ -13,3 +13,7 @@ http://jsnetworkx.org/
 https://github.com/jsexauer/networkx_viewer
 
 https://github.com/nipy/brainx
+
+http://mriduls.github.io/moving-from-networkx-1-xx-to-networkx-2-0/
+
+http://graphspace.org/graphs/annaritz@vt.edu/EdgeStyles
