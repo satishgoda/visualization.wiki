@@ -40,7 +40,12 @@ Point to a directory that contains the PlantUML files that you want to be conver
 
 PlantUML will scan the specified directories and automatically generate images.
 
-You can continue to edit the text files and watch in wonder as PlantUML updates the diagrams.
+You can continue to edit the text files and watch in wonder as PlantUML updates the diagrams (after you save the text file!).
+
+By adding the following command in vim, exiting insert mode is saving the buffer, thus updating the image
+http://stackoverflow.com/questions/6991638/how-to-auto-save-a-file-every-1-second-in-vim
+
+    autocmd CursorHold,CursorHoldI,InsertLeave * silent! wall
 
 Even with a single file containing multiple blocks of plantuml diagram definitions, the runtime will generate multiple images!
 
