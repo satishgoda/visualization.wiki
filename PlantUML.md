@@ -9,8 +9,13 @@
 * https://github.com/satishgoda/pyplantuml
 
 ## Installation on Windows
+* http://plantuml.com/graphvizdot.html
+
+Environment variable had to be wrapped in double quotes
 
     GRAPHVIZ_DOT "E:\Program Files (x86)\Graphviz2.38\bin\dot.exe"
+
+Upon launching the About dialog in the plantuml GUI
 
     Loaded from jar:file:/E:/visualization/plantuml.8043.jar!/  
     The environment variable GRAPHVIZ_DOT has been set to E:\Program Files (x86)\Graphviz2.38\bin\dot.exe 
