@@ -9,6 +9,7 @@
 * https://github.com/satishgoda/pyplantuml
 
 ## Installation on Windows
+
 * http://plantuml.com/graphvizdot.html
 
 Environment variable had to be wrapped in double quotes
@@ -28,3 +29,38 @@ Upon launching the About dialog in the plantuml GUI
     1.8.0_91-b15 
     Windows 8.1 
     Processors: 4
+
+## Using PlantUML
+
+Running the following command or clicking an icon will launch the GUI mode of PlantUML.
+
+    java -jar plantuml.jar
+
+Point to a directory that contains the PlantUML files that you want to be converted to images.
+
+PlantUML will scan the specified directories and automatically generate images.
+
+You can continue to edit the text files and watch in wonder as PlantUML updates the diagrams.
+
+Even with a single file containing multiple blocks of plantuml diagram definitions, the runtime will generate multiple images!
+
+    @startuml
+    title page 1
+    hide footbox
+    
+    actor A
+    actor B 
+    
+    participant C
+    
+    A -> B : Apple
+    B -> C : Boy
+    C --> A : Cat
+    C --> B : Cat
+    @enduml
+    
+    @startuml
+    title page 2
+    A -> C
+    B -> C
+    @enduml
