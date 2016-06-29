@@ -27,3 +27,8 @@ digraph graphname {
 ## Online Graph Drawing
 * http://www.gravizo.com
 * http://www.webgraphviz.com
+
+## Daily
+* https://www.mankier.com/1/gvmap
+* https://www.mankier.com/1/edgepaint
+* https://www.mankier.com/1/cluster
