@@ -44,6 +44,10 @@ You can continue to edit the text files and watch in wonder as PlantUML updates 
 
 Even with a single file containing multiple blocks of plantuml diagram definitions, the runtime will generate multiple images!
 
+Input file:
+
+sequence_ABC.txt
+
     @startuml
     title page 1
     hide footbox
@@ -64,3 +68,8 @@ Even with a single file containing multiple blocks of plantuml diagram definitio
     A -> C
     B -> C
     @enduml
+
+Output files:
+
+    sequence_ABC.png
+    sequence_ABC_001.png
