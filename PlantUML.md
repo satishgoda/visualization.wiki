@@ -51,7 +51,9 @@ Even with a single file containing multiple blocks of plantuml diagram definitio
 
 Input file:
 
-sequence_ABC.txt
+    sequence_ABC.txt
+
+File content:
 
     @startuml
     title page 1
