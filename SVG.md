@@ -1,5 +1,10 @@
 ## Specification
+* https://www.w3.org/TR/SVG/intro.html
+* https://www.w3.org/TR/SVG/coords.html
 * http://www.w3.org/TR/SVG/interact.html
+
+## Notes
+* https://www.w3.org/TR/SVG/struct.html#GElement
 
 ## Tutorial
 * http://rvlasveld.github.io/blog/2013/07/02/creating-interactive-graphs-with-svg-part-1
