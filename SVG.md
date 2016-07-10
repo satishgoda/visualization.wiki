@@ -3,12 +3,18 @@
 * https://www.w3.org/TR/SVG/coords.html
 * http://www.w3.org/TR/SVG/interact.html
 
-## Notes
-* https://www.w3.org/TR/SVG/struct.html#GElement
-
 ## Tutorial
+* https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html
 * http://rvlasveld.github.io/blog/2013/07/02/creating-interactive-graphs-with-svg-part-1
 * http://rvlasveld.github.io/blog/2013/07/12/creating-interactive-graphs-with-svg-part-2
+
+## Notes
+* http://www.schepers.cc/svg/blendups/embedding.html
+* http://dh.obdurodon.org/svg-embedding.xhtml
+* https://www.w3.org/TR/SVG/struct.html#GElement
+
+## Gurus
+* http://www.adobe.com/devnet/svg/articles/svg-jon-ferraiolo-interview.html
 
 ## Misc
 * http://keith-wood.name/svg.html
