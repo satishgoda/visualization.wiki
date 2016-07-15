@@ -3,6 +3,9 @@
 * https://www.w3.org/TR/SVG/coords.html
 * http://www.w3.org/TR/SVG/interact.html
 
+## Viewers
+* http://xmlgraphics.apache.org/batik/tools/browser.html
+
 ## Tutorial
 * https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html
 * http://rvlasveld.github.io/blog/2013/07/02/creating-interactive-graphs-with-svg-part-1
